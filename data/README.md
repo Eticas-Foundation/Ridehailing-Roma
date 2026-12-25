@@ -2,7 +2,7 @@
 
 ## Overview
 
-This directory contains four datasets reconstructed from the audit report tables. The underlying raw trip request logs (ride availability and EWT per individual request) are held separately — see the note on raw data below.
+This directory contains the 240 trip requests behind the audit (`trip-requests.csv`), the result tables from the audit report and the experiment design.
 
 ---
 
@@ -75,12 +75,20 @@ An illustrative example showing the three destination types selected for the Rom
 
 ---
 
-## Raw Data
+## trip-requests.csv
 
-The raw trip-level dataset (one row per trip request, with neighborhood, destination, time window, availability result, and EWT) is **not included** in this public repository. Reasons:
+All 240 trip requests, one row each. They reproduce every availability and wait time result in the audit report.
 
-- Trip requests were submitted via sock puppet accounts. Publishing raw logs may reveal operational details of the data collection methodology that could be exploited to circumvent future audits of this kind.
-- The audit report notes that "All code scripts and datasets are available on Eticas Foundation's GitHub" — this repository fulfils that commitment at the aggregate level. Contact Eticas Foundation for access to raw data for research replication purposes.
+| Field | Description |
+|---|---|
+| `group` | `Roma` or `Control` |
+| `neighborhood` | Settlement or neighborhood of origin |
+| `destination_type` | `city_center`, `nearest_commercial_center` or `nearest_hospital` |
+| `hour_utc` | Hour of the request in UTC. Madrid local time is one hour later |
+| `available` | Whether Uber offered a ride |
+| `ewt_min` | Estimated wait time in minutes, blank when no ride was offered |
+
+Requests were made with sock puppet accounts and no trips were booked, so no passenger or driver data is involved. Exact pickup and drop-off addresses are left out to avoid pointing to specific places inside Roma settlements.
 
 ---
 

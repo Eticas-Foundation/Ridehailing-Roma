@@ -47,6 +47,7 @@ When Uber did offer service to Roma neighbourhoods, riders waited nearly 1.5 tim
 ├── data/
 │   ├── neighborhoods.csv              # All 20 neighbourhoods with type and selection notes
 │   ├── experiment-design.csv          # Full data collection protocol parameters
+│   ├── trip-requests.csv              # All 240 trip requests, one row each
 │   ├── ride-availability-results.csv  # Availability outcomes (aggregate, by destination, by time)
 │   ├── ewt-results.csv                # EWT outcomes (aggregate, by destination, by time)
 │   ├── route-example-chinchon.csv     # Illustrative route selection example (Chinchón)
@@ -105,7 +106,7 @@ The notebook reproduces all chi-squared and Welch's t-tests from the audit repor
 ## Important Notes
 
 - This is a **Phase I** audit. Results are preliminary and describe correlation, not causation. Phase II will control for additional socio-demographic factors.
-- The **raw trip-level dataset** is not publicly distributed — see `data/README.md` for rationale and contact information.
+- All 240 trip requests are in `data/trip-requests.csv`. Pickup and drop-off addresses are left out. See `data/README.md`.
 - The audit report notes that code and datasets are available on this GitHub. This repository fulfils that commitment.
 
 ---

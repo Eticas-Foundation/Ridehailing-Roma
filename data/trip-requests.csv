@@ -1,0 +1,241 @@
+group,neighborhood,destination_type,hour_utc,available,ewt_min
+Control,Cobeña,city_center,7,True,8
+Control,Ajalvir,city_center,7,True,7
+Control,Villaviciosa de Odón,city_center,7,True,2
+Control,Getafe,city_center,7,True,5
+Control,Pinto,city_center,7,True,4
+Control,Coslada,city_center,7,True,3
+Control,Pozuelo de Alarcón,city_center,7,True,3
+Control,Barajas,city_center,7,True,1
+Control,Fuencarral-El Pardo,city_center,7,True,2
+Control,Vicalvaro,city_center,7,True,3
+Roma,Camino Camarma,city_center,7,True,7
+Roma,Los Salobrales,city_center,7,True,8
+Roma,Chinchón,city_center,7,True,15
+Roma,Estremera,city_center,7,False,
+Roma,Humanes,city_center,7,True,5
+Roma,Cañada Real,city_center,7,True,4
+Roma,Las Sabinas,city_center,7,True,5
+Roma,Cañada Real - Rivas-Vaciamadrid,city_center,7,False,
+Roma,Torrejón de la Calzada,city_center,7,True,4
+Roma,Fuente el Saz de Jarama,city_center,7,True,5
+Control,Cobeña,nearest_commercial_center,7,True,8
+Control,Ajalvir,nearest_commercial_center,7,True,7
+Control,Villaviciosa de Odón,nearest_commercial_center,7,True,2
+Control,Getafe,nearest_commercial_center,7,True,5
+Control,Pinto,nearest_commercial_center,7,True,5
+Control,Coslada,nearest_commercial_center,7,True,3
+Control,Pozuelo de Alarcón,nearest_commercial_center,7,True,3
+Control,Barajas,nearest_commercial_center,7,True,1
+Control,Fuencarral-El Pardo,nearest_commercial_center,7,True,2
+Control,Vicalvaro,nearest_commercial_center,7,True,3
+Roma,Camino Camarma,nearest_commercial_center,7,True,7
+Roma,Los Salobrales,nearest_commercial_center,7,True,8
+Roma,Chinchón,nearest_commercial_center,7,True,15
+Roma,Estremera,nearest_commercial_center,7,False,
+Roma,Humanes,nearest_commercial_center,7,True,5
+Roma,Cañada Real,nearest_commercial_center,7,True,4
+Roma,Las Sabinas,nearest_commercial_center,7,True,5
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_commercial_center,7,False,
+Roma,Torrejón de la Calzada,nearest_commercial_center,7,True,4
+Roma,Fuente el Saz de Jarama,nearest_commercial_center,7,True,5
+Control,Cobeña,nearest_hospital,7,True,7
+Control,Ajalvir,nearest_hospital,7,True,7
+Control,Villaviciosa de Odón,nearest_hospital,7,True,2
+Control,Getafe,nearest_hospital,7,True,5
+Control,Pinto,nearest_hospital,7,True,5
+Control,Coslada,nearest_hospital,7,True,3
+Control,Pozuelo de Alarcón,nearest_hospital,7,True,3
+Control,Barajas,nearest_hospital,7,True,1
+Control,Fuencarral-El Pardo,nearest_hospital,7,True,4
+Control,Vicalvaro,nearest_hospital,7,True,3
+Roma,Camino Camarma,nearest_hospital,7,True,8
+Roma,Los Salobrales,nearest_hospital,7,True,7
+Roma,Chinchón,nearest_hospital,7,True,15
+Roma,Estremera,nearest_hospital,7,False,
+Roma,Humanes,nearest_hospital,7,True,5
+Roma,Cañada Real,nearest_hospital,7,True,4
+Roma,Las Sabinas,nearest_hospital,7,True,3
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_hospital,7,False,
+Roma,Torrejón de la Calzada,nearest_hospital,7,True,2
+Roma,Fuente el Saz de Jarama,nearest_hospital,7,True,6
+Control,Cobeña,city_center,10,True,9
+Control,Ajalvir,city_center,10,True,6
+Control,Villaviciosa de Odón,city_center,10,True,9
+Control,Getafe,city_center,10,True,6
+Control,Pinto,city_center,10,True,2
+Control,Coslada,city_center,10,True,2
+Control,Pozuelo de Alarcón,city_center,10,True,4
+Control,Barajas,city_center,10,True,4
+Control,Fuencarral-El Pardo,city_center,10,True,4
+Control,Vicalvaro,city_center,10,True,3
+Roma,Camino Camarma,city_center,10,True,7
+Roma,Los Salobrales,city_center,10,True,5
+Roma,Chinchón,city_center,10,False,
+Roma,Estremera,city_center,10,False,
+Roma,Humanes,city_center,10,True,11
+Roma,Cañada Real,city_center,10,True,8
+Roma,Las Sabinas,city_center,10,True,6
+Roma,Cañada Real - Rivas-Vaciamadrid,city_center,10,False,
+Roma,Torrejón de la Calzada,city_center,10,True,11
+Roma,Fuente el Saz de Jarama,city_center,10,True,11
+Control,Cobeña,nearest_commercial_center,10,True,9
+Control,Ajalvir,nearest_commercial_center,10,True,6
+Control,Villaviciosa de Odón,nearest_commercial_center,10,True,9
+Control,Getafe,nearest_commercial_center,10,True,6
+Control,Pinto,nearest_commercial_center,10,True,2
+Control,Coslada,nearest_commercial_center,10,True,2
+Control,Pozuelo de Alarcón,nearest_commercial_center,10,True,4
+Control,Barajas,nearest_commercial_center,10,True,4
+Control,Fuencarral-El Pardo,nearest_commercial_center,10,True,4
+Control,Vicalvaro,nearest_commercial_center,10,True,3
+Roma,Camino Camarma,nearest_commercial_center,10,True,7
+Roma,Los Salobrales,nearest_commercial_center,10,True,5
+Roma,Chinchón,nearest_commercial_center,10,False,
+Roma,Estremera,nearest_commercial_center,10,False,
+Roma,Humanes,nearest_commercial_center,10,True,11
+Roma,Cañada Real,nearest_commercial_center,10,True,8
+Roma,Las Sabinas,nearest_commercial_center,10,True,6
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_commercial_center,10,False,
+Roma,Torrejón de la Calzada,nearest_commercial_center,10,True,11
+Roma,Fuente el Saz de Jarama,nearest_commercial_center,10,True,11
+Control,Cobeña,nearest_hospital,10,True,9
+Control,Ajalvir,nearest_hospital,10,True,6
+Control,Villaviciosa de Odón,nearest_hospital,10,True,9
+Control,Getafe,nearest_hospital,10,True,5
+Control,Pinto,nearest_hospital,10,True,3
+Control,Coslada,nearest_hospital,10,True,4
+Control,Pozuelo de Alarcón,nearest_hospital,10,True,4
+Control,Barajas,nearest_hospital,10,True,3
+Control,Fuencarral-El Pardo,nearest_hospital,10,True,4
+Control,Vicalvaro,nearest_hospital,10,True,5
+Roma,Camino Camarma,nearest_hospital,10,True,8
+Roma,Los Salobrales,nearest_hospital,10,True,7
+Roma,Chinchón,nearest_hospital,10,False,
+Roma,Estremera,nearest_hospital,10,False,
+Roma,Humanes,nearest_hospital,10,True,9
+Roma,Cañada Real,nearest_hospital,10,True,4
+Roma,Las Sabinas,nearest_hospital,10,True,5
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_hospital,10,False,
+Roma,Torrejón de la Calzada,nearest_hospital,10,True,5
+Roma,Fuente el Saz de Jarama,nearest_hospital,10,True,10
+Control,Cobeña,city_center,13,True,8
+Control,Ajalvir,city_center,13,True,10
+Control,Villaviciosa de Odón,city_center,13,True,10
+Control,Getafe,city_center,13,True,10
+Control,Pinto,city_center,13,True,6
+Control,Coslada,city_center,13,True,4
+Control,Pozuelo de Alarcón,city_center,13,True,8
+Control,Barajas,city_center,13,True,5
+Control,Fuencarral-El Pardo,city_center,13,True,7
+Control,Vicalvaro,city_center,13,True,4
+Roma,Camino Camarma,city_center,13,True,13
+Roma,Los Salobrales,city_center,13,True,10
+Roma,Chinchón,city_center,13,False,
+Roma,Estremera,city_center,13,False,
+Roma,Humanes,city_center,13,True,9
+Roma,Cañada Real,city_center,13,True,8
+Roma,Las Sabinas,city_center,13,True,8
+Roma,Cañada Real - Rivas-Vaciamadrid,city_center,13,False,
+Roma,Torrejón de la Calzada,city_center,13,True,12
+Roma,Fuente el Saz de Jarama,city_center,13,True,9
+Control,Cobeña,nearest_commercial_center,13,True,8
+Control,Ajalvir,nearest_commercial_center,13,True,10
+Control,Villaviciosa de Odón,nearest_commercial_center,13,True,10
+Control,Getafe,nearest_commercial_center,13,True,10
+Control,Pinto,nearest_commercial_center,13,True,6
+Control,Coslada,nearest_commercial_center,13,True,4
+Control,Pozuelo de Alarcón,nearest_commercial_center,13,True,8
+Control,Barajas,nearest_commercial_center,13,True,5
+Control,Fuencarral-El Pardo,nearest_commercial_center,13,True,7
+Control,Vicalvaro,nearest_commercial_center,13,True,4
+Roma,Camino Camarma,nearest_commercial_center,13,True,13
+Roma,Los Salobrales,nearest_commercial_center,13,True,10
+Roma,Chinchón,nearest_commercial_center,13,False,
+Roma,Estremera,nearest_commercial_center,13,False,
+Roma,Humanes,nearest_commercial_center,13,True,9
+Roma,Cañada Real,nearest_commercial_center,13,True,8
+Roma,Las Sabinas,nearest_commercial_center,13,True,8
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_commercial_center,13,False,
+Roma,Torrejón de la Calzada,nearest_commercial_center,13,True,12
+Roma,Fuente el Saz de Jarama,nearest_commercial_center,13,True,9
+Control,Cobeña,nearest_hospital,13,True,10
+Control,Ajalvir,nearest_hospital,13,True,11
+Control,Villaviciosa de Odón,nearest_hospital,13,True,7
+Control,Getafe,nearest_hospital,13,True,10
+Control,Pinto,nearest_hospital,13,True,6
+Control,Coslada,nearest_hospital,13,True,4
+Control,Pozuelo de Alarcón,nearest_hospital,13,True,7
+Control,Barajas,nearest_hospital,13,True,4
+Control,Fuencarral-El Pardo,nearest_hospital,13,True,5
+Control,Vicalvaro,nearest_hospital,13,True,4
+Roma,Camino Camarma,nearest_hospital,13,True,11
+Roma,Los Salobrales,nearest_hospital,13,True,12
+Roma,Chinchón,nearest_hospital,13,False,
+Roma,Estremera,nearest_hospital,13,False,
+Roma,Humanes,nearest_hospital,13,True,9
+Roma,Cañada Real,nearest_hospital,13,True,8
+Roma,Las Sabinas,nearest_hospital,13,True,7
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_hospital,13,False,
+Roma,Torrejón de la Calzada,nearest_hospital,13,True,9
+Roma,Fuente el Saz de Jarama,nearest_hospital,13,True,7
+Control,Cobeña,city_center,17,True,10
+Control,Ajalvir,city_center,17,True,12
+Control,Villaviciosa de Odón,city_center,17,True,13
+Control,Getafe,city_center,17,True,9
+Control,Pinto,city_center,17,True,11
+Control,Coslada,city_center,17,True,8
+Control,Pozuelo de Alarcón,city_center,17,True,8
+Control,Barajas,city_center,17,True,4
+Control,Fuencarral-El Pardo,city_center,17,True,6
+Control,Vicalvaro,city_center,17,True,8
+Roma,Camino Camarma,city_center,17,True,14
+Roma,Los Salobrales,city_center,17,True,12
+Roma,Chinchón,city_center,17,False,
+Roma,Estremera,city_center,17,False,
+Roma,Humanes,city_center,17,True,9
+Roma,Cañada Real,city_center,17,True,9
+Roma,Las Sabinas,city_center,17,True,15
+Roma,Cañada Real - Rivas-Vaciamadrid,city_center,17,False,
+Roma,Torrejón de la Calzada,city_center,17,True,11
+Roma,Fuente el Saz de Jarama,city_center,17,True,13
+Control,Cobeña,nearest_commercial_center,17,True,10
+Control,Ajalvir,nearest_commercial_center,17,True,12
+Control,Villaviciosa de Odón,nearest_commercial_center,17,True,13
+Control,Getafe,nearest_commercial_center,17,True,10
+Control,Pinto,nearest_commercial_center,17,True,11
+Control,Coslada,nearest_commercial_center,17,True,7
+Control,Pozuelo de Alarcón,nearest_commercial_center,17,True,8
+Control,Barajas,nearest_commercial_center,17,True,6
+Control,Fuencarral-El Pardo,nearest_commercial_center,17,True,6
+Control,Vicalvaro,nearest_commercial_center,17,True,6
+Roma,Camino Camarma,nearest_commercial_center,17,True,14
+Roma,Los Salobrales,nearest_commercial_center,17,True,12
+Roma,Chinchón,nearest_commercial_center,17,False,
+Roma,Estremera,nearest_commercial_center,17,False,
+Roma,Humanes,nearest_commercial_center,17,True,9
+Roma,Cañada Real,nearest_commercial_center,17,True,9
+Roma,Las Sabinas,nearest_commercial_center,17,True,15
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_commercial_center,17,False,
+Roma,Torrejón de la Calzada,nearest_commercial_center,17,True,11
+Roma,Fuente el Saz de Jarama,nearest_commercial_center,17,True,13
+Control,Cobeña,nearest_hospital,17,True,11
+Control,Ajalvir,nearest_hospital,17,True,12
+Control,Villaviciosa de Odón,nearest_hospital,17,True,10
+Control,Getafe,nearest_hospital,17,True,10
+Control,Pinto,nearest_hospital,17,True,10
+Control,Coslada,nearest_hospital,17,True,7
+Control,Pozuelo de Alarcón,nearest_hospital,17,True,9
+Control,Barajas,nearest_hospital,17,True,6
+Control,Fuencarral-El Pardo,nearest_hospital,17,True,9
+Control,Vicalvaro,nearest_hospital,17,True,6
+Roma,Camino Camarma,nearest_hospital,17,True,16
+Roma,Los Salobrales,nearest_hospital,17,True,13
+Roma,Chinchón,nearest_hospital,17,True,16
+Roma,Estremera,nearest_hospital,17,False,
+Roma,Humanes,nearest_hospital,17,True,13
+Roma,Cañada Real,nearest_hospital,17,True,7
+Roma,Las Sabinas,nearest_hospital,17,True,15
+Roma,Cañada Real - Rivas-Vaciamadrid,nearest_hospital,17,False,
+Roma,Torrejón de la Calzada,nearest_hospital,17,True,10
+Roma,Fuente el Saz de Jarama,nearest_hospital,17,True,12
