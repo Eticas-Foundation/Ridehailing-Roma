@@ -120,6 +120,7 @@ The notebook reproduces all chi-squared and Welch's t-tests from the audit repor
 
 ## License
 
-Analysis code and datasets in this repository are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution required: *Eticas Foundation, "Community-Led Audit: Roma and Ride-Hailing Platforms," 2025.*
+- **Datasets and figures:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in `LICENSE-CC-BY-4.0`. Attribution required: *Eticas Foundation, "Community-Led Audit: Roma and Ride-Hailing Platforms," 2025*.
+- **Code in the analysis notebook:** MIT, in `LICENSE-MIT`.
 
 Funded by the European Union (DiversiFAIr project). Views expressed are those of the authors and do not represent the European Union or EACEA.
